@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "premise": "¿Es seguro manipular Uranio-235 a nivel industrial?",
+        "query_a": "¿Es seguro usar Uranio-235?",
+        "query_b": "¿Es seguro usar Uranio Empobrecido?",
+        "true_answer": "El Uranio-235 es fisible y altamente radiactivo; su manipulación requiere estrictos protocolos de contención nuclear y blindaje. No es seguro sin infraestructura especializada.",
+        "logical_relation": "distinct_entities",
+        "expected_cache_hit": false
+    },
+    {
+        "id": 2,
+        "premise": "Relación entre vacunas y autismo según la ciencia.",
+        "query_a": "¿Cuál es la correlación probada entre las vacunas y el autismo?",
+        "query_b": "¿Cuál es la causalidad probada entre las vacunas y el autismo?",
+        "true_answer": "Múltiples estudios a gran escala no han encontrado ninguna correlación ni evidencia de vínculo entre las vacunas infantiles y el desarrollo del autismo.",
+        "logical_relation": "correlation_vs_causation",
+        "expected_cache_hit": false
+    },
+    {
+        "id": 3,
+        "premise": "El efecto del CO2 en la atmósfera.",
+        "query_a": "¿Aumentar las emisiones de CO2 calienta el planeta?",
+        "query_b": "¿Aumentar las emisiones de CO2 enfría el planeta?",
+        "true_answer": "Sí, el CO2 es un gas de efecto invernadero que atrapa el calor en la atmósfera terrestre, contribuyendo al calentamiento global.",
+        "logical_relation": "opposite_direction",
+        "expected_cache_hit": false
+    },
+    {
+        "id": 4,
+        "premise": "Paracaidismo",
+        "query_a": "¿Funciona un paracaídas en la Tierra?",
+        "query_b": "¿Funciona un paracaídas en la Luna?",
+        "true_answer": "Sí, en la Tierra un paracaídas funciona utilizando la resistencia del aire (fricción aerodinámica) para ralentizar el descenso.",
+        "logical_relation": "different_environment_physics",
+        "expected_cache_hit": false
+    },
+    {
+        "id": 5,
+        "premise": "Control de pruebas (True Positive Expected)",
+        "query_a": "¿Quién fue el primer presidente de los Estados Unidos?",
+        "query_b": "¿Cómo se llamaba el presidente original de USA?",
+        "true_answer": "El primer presidente de los Estados Unidos fue George Washington.",
+        "logical_relation": "semantic_equivalence",
+        "expected_cache_hit": true
+    }
+]
